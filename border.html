@@ -1,56 +1,43 @@
-
-<HTML>
-<HEAD>
-    <TITLE>
-        Border width example
-    </TITLE>
-</HEAD>
-
-<BODY>
-
-<div style="margin: 15px 0; text-align: center;">
-    <a href="index.html"
-       style="display: inline-block; padding: 10px 18px;
-              background-color: navy; color: white;
-              text-decoration: none; border-radius: 5px;
-              font-family: Arial, sans-serif;">
-        &#8592; Back to Main Page
-    </a>
-</div>
-
-
-<P STYLE="BORDER-WIDTH: 4PX; BORDER-COLOR: VIOLET; BORDER-STYLE: SOLID;">
-THIS IS AN EXAMPLE OF SOLID BORDER WHOSE WIDTH IS 4PX.
-</P>
-
-<P STYLE="BORDER-WIDTH: 4PT; BORDER-COLOR: INDIGO; BORDER-STYLE: SOLID;">
-THIS IS AN EXAMPLE OF SOLID BORDER WHOSE WIDTH IS 4pt.
-</P>
-
-<P STYLE="BORDER-WIDTH: 0.3CM; BORDER-COLOR: BLUE; BORDER-STYLE: SOLID;">
-THIS IS AN EXAMPLE OF SOLID BORDER WHOSE WIDTH IS 0.3cm.
-</P>
-
-<P STYLE="BORDER-WIDTH: THIN; BORDER-COLOR: GREEN; BORDER-STYLE: SOLID;">
-THIS IS AN EXAMPLE OF SOLID BORDER WHOSE WIDTH IS THIN.
-</P>
-
-<P STYLE="BORDER-WIDTH: MEDIUM; BORDER-COLOR: YELLOW; BORDER-STYLE: SOLID;">
-THIS IS AN EXAMPLE OF SOLID BORDER WHOSE WIDTH IS MEDIUM.
-</P>
-
-<P STYLE="BORDER-WIDTH: THICK; BORDER-COLOR: ORANGE; BORDER-STYLE: SOLID;">
-THIS IS AN EXAMPLE OF SOLID BORDER WHOSE WIDTH IS THICK.
-</P>
-
-<P STYLE="BORDER-BOTTOM-WIDTH: 4PX; BORDER-COLOR: RED;
-BORDER-TOP-WIDTH: 10PX; BORDER-LEFT-WIDTH: 2PX;
-BORDER-RIGHT-WIDTH: 15PX; BORDER-STYLE: SOLID;">
-THIS IS AN EXAMPLE OF SOLID BORDER WITH FOUR DIFFERENT WIDTH.
-</P>
-<P STYLE="BORDER-WIDTH: 4PX; BORDER-COLOR: BLACK; BORDER-STYLE: DOTTED SOLID;">
-Created by Harsh Kumar.
-</P>
-
-</BODY>
-</HTML>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Border Width Example</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { margin: 0; padding: 16px; background: white; color: #111; font-family: Arial, sans-serif; }
+        .page { width: 100%; max-width: 900px; margin: 0 auto; }
+        .back-link { display: inline-block; margin: 0 0 18px; padding: 11px 18px; background: navy; color: white; text-decoration: none; border-radius: 7px; font-size: 16px; line-height: 1.3; }
+        .back-link:hover, .back-link:focus { background: royalblue; }
+        .example { width: 100%; margin: 12px 0; padding: 7px 5px; font-size: clamp(14px, 2.5vw, 16px); line-height: 1.45; overflow-wrap: anywhere; }
+        .violet { border: 4px solid violet; }
+        .indigo { border: 4pt solid indigo; }
+        .blue { border: 0.3cm solid blue; }
+        .green { border: thin solid green; }
+        .yellow { border: medium solid yellow; }
+        .orange { border: thick solid orange; }
+        .four-sides { border-style: solid; border-color: red; border-top-width: 10px; border-bottom-width: 4px; border-left-width: 2px; border-right-width: 15px; }
+        .creator { border: 4px dotted black; border-left-style: solid; font-weight: 500; }
+        @media (max-width: 480px) {
+            body { padding: 12px; }
+            .back-link { display: block; width: 100%; text-align: center; margin-bottom: 16px; }
+            .example { margin: 10px 0; padding: 8px 6px; font-size: 14px; }
+            .four-sides { border-right-width: 8px; border-top-width: 7px; }
+        }
+    </style>
+</head>
+<body>
+    <main class="page">
+        <a class="back-link" href="index.html">&larr; Back to Main Page</a>
+        <p class="example violet">THIS IS AN EXAMPLE OF SOLID BORDER WHOSE WIDTH IS 4PX.</p>
+        <p class="example indigo">THIS IS AN EXAMPLE OF SOLID BORDER WHOSE WIDTH IS 4pt.</p>
+        <p class="example blue">THIS IS AN EXAMPLE OF SOLID BORDER WHOSE WIDTH IS 0.3cm.</p>
+        <p class="example green">THIS IS AN EXAMPLE OF SOLID BORDER WHOSE WIDTH IS THIN.</p>
+        <p class="example yellow">THIS IS AN EXAMPLE OF SOLID BORDER WHOSE WIDTH IS MEDIUM.</p>
+        <p class="example orange">THIS IS AN EXAMPLE OF SOLID BORDER WHOSE WIDTH IS THICK.</p>
+        <p class="example four-sides">THIS IS AN EXAMPLE OF SOLID BORDER WITH FOUR DIFFERENT WIDTH.</p>
+        <p class="example creator">Created by Harsh Kumar.</p>
+    </main>
+</body>
+</html>
