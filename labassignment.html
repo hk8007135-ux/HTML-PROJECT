@@ -1,40 +1,27 @@
-
-<HTML>
-<HEAD>
-<TITLE>STYLED WEB PAGE</TITLE>
-</HEAD>
-
-<BODY>
-
-<div style="margin: 15px 0; text-align: center;">
-    <a href="index.html"
-       style="display: inline-block; padding: 10px 18px;
-              background-color: navy; color: white;
-              text-decoration: none; border-radius: 5px;
-              font-family: Arial, sans-serif;">
-        &#8592; Back to Main Page
-    </a>
-</div>
-
-
-<P STYLE="
-MARGIN-TOP:30PX;
-MARGIN-LEFT:100PX;
-WIDTH:350PX;
-HEIGHT:170PX;
-BACKGROUND-COLOR:PINK;
-BORDER:10PX SOLID BLACK;
-OUTLINE:20PX RIDGE RED;
-FONT-STYLE:ITALIC;
-FONT-SIZE:20PX;
-FONT-FAMILY:VERDANA;
-LINE-HEIGHT:170PX;
-TEXT-ALIGN:CENTER;
-">
-
-Honesty is the best policy.
-
-</P>
-
-</BODY>
-</HTML>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Styled Web Page</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { margin: 0; padding: 16px; background: white; color: #111; font-family: Arial, sans-serif; }
+        .page { width: 100%; max-width: 900px; margin: 0 auto; }
+        .back-link { display: inline-block; margin: 0 0 18px; padding: 11px 18px; background: navy; color: white; text-decoration: none; border-radius: 7px; font-size: 16px; line-height: 1.3; }
+        .back-link:hover, .back-link:focus { background: royalblue; }
+        .message { width: min(350px, calc(100% - 44px)); min-height: 170px; margin: 30px auto; padding: 16px; display: flex; align-items: center; justify-content: center; background: pink; border: 10px solid black; outline: 20px ridge red; outline-offset: 0; font-style: italic; font-size: 20px; font-family: Verdana, sans-serif; line-height: 1.4; text-align: center; overflow-wrap: anywhere; }
+        @media (max-width: 480px) {
+            body { padding: 12px; }
+            .back-link { display: block; width: 100%; text-align: center; margin-bottom: 16px; }
+            .message { width: calc(100% - 36px); min-height: 150px; margin: 26px auto; padding: 12px; border-width: 7px; outline-width: 9px; font-size: clamp(17px, 5vw, 20px); }
+        }
+    </style>
+</head>
+<body>
+    <main class="page">
+        <a class="back-link" href="index.html">&larr; Back to Main Page</a>
+        <p class="message">Honesty is the best policy.</p>
+    </main>
+</body>
+</html>
